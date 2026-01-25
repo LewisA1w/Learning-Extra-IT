@@ -1,6 +1,6 @@
 # Learning-Extra-IT
 All the topics of IT (Information-technology) you will get here :- 
-[Explanation of Number_system](Number%20system.docx)
+[Explanation of Number_system](Number system.pdf)
    - Decimal, binary, hexdecimal, Octal
    -  conversions like decimal to binary & hexa & octal 
    -  conversions like binary to decimal & hexa & octal
